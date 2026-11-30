@@ -1,0 +1,22 @@
+# Private YB locator files
+config/notion-config.local.yaml
+config/*.local.yaml
+config/*.local.yml
+
+# Private connector settings and credentials
+.env
+.env.*
+!.env.example
+.mcp.json
+.cursor/mcp.json
+.codex/config.toml
+credentials/
+secrets/
+tokens/
+
+# Local validation material
+tests/local-results/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db

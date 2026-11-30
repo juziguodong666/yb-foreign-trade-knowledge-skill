@@ -1,0 +1,14 @@
+# 私有定位信息示例。实际字段由部署平台或适配器映射。
+# 保留本示例中的占位符。真实定位符仅填写到被忽略的本地副本。
+# 授权在平台连接设置或安全凭据存储中完成。
+notion:
+  mcp_connection: "<PLATFORM_READ_ONLY_CONNECTION_NAME>"
+  knowledge_base_home: "<YB_HOME_PAGE_ID_OR_LINK>"
+  rules:
+    agent_usage: "<AGENT_USAGE_RULES_PAGE_ID_OR_LINK>"
+    material_entry: "<MATERIAL_ENTRY_RULES_PAGE_ID_OR_LINK>"
+    yb_configuration: "<YB_CONFIGURATION_PAGE_ID_OR_LINK>"
+  collections:
+    methods: "<YB_METHOD_COLLECTION_ID_OR_LINK>"
+    materials: "<YB_MATERIAL_COLLECTION_ID_OR_LINK>"
+    original_archives: "<YB_ORIGINAL_ARCHIVE_COLLECTION_ID_OR_LINK>"
